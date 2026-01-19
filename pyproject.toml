@@ -1,0 +1,13 @@
+[project]
+name = "extwiz-tests"
+version = "0.1.0"
+description = "Functional tests for extwiz"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pillow>=10.0.0",
+    "pillow-heif>=0.13.0",
+]
+
+[tool.uv]
+dev-dependencies = []
