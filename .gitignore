@@ -2,3 +2,5 @@
 extwiz
 bin/*
 .env
+
+tests/data
