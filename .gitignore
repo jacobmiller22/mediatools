@@ -1,0 +1,6 @@
+.venv
+extwiz
+bin/*
+.env
+
+tests/data
